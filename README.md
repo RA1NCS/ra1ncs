@@ -1,5 +1,5 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=1795931061">
-  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg?v=1795931061">
-  <img alt="shreyan@ra1ncs" src="dark_mode.svg?v=1795931061">
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=1795964736">
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg?v=1795964736">
+  <img alt="shreyan@ra1ncs" src="dark_mode.svg?v=1795964736">
 </picture>
